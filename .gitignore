@@ -1,0 +1,15 @@
+data/*
+!data/.gitkeep
+*.pkl
+*.npy
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.key
+
+# lingkungan & keluaran lokal
+.venv/
+uas_work/
+outputs/main_run/
+outputs/scores_example.csv
+*.log

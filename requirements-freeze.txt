@@ -1,0 +1,16 @@
+ipykernel==7.4.0
+joblib==1.6.0
+keras==3.16.0
+matplotlib==3.11.2
+nbconvert==7.18.0
+nbformat==5.11.1
+numpy==2.5.4
+openpyxl==3.1.5
+pandas==3.0.6
+pyarrow==26.0.1
+python-pptx==1.0.2
+reportlab==5.0.1
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+tensorflow-cpu==2.22.0
